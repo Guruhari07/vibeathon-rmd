@@ -1,0 +1,4 @@
+project_id = "jhlzbldxeiwagabsresb"
+
+[functions.analyze-emergency]
+verify_jwt = false
